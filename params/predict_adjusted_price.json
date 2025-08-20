@@ -1,0 +1,6 @@
+{
+  "base_price": 5000,
+  "inflation_rate": 0.05,
+  "demand_index": 0.03,
+  "competition_factor": 0.02
+}

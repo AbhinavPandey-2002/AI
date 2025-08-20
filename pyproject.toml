@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "flask-gemini-chatbot"
+version = "0.1.0"
+description = ""
+authors = ["AbhinavPandey-2002 <21302@iiitu.ac.in>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+flask = ">=3.1.1,<4.0.0"
+flask-cors = ">=6.0.1,<7.0.0"
+google-generativeai = ">=0.9.0"
+python-dotenv = ">=1.1.1,<2.0.0"
+openai = ">=1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.1"
+black = "^25.1.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
